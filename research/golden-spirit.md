@@ -191,6 +191,8 @@ SS: Caesar, Giorno, Jonathan, Koichi · S: Bucciarati, Ermes, F.F., Johngalli A.
 - **v1.0.10 (Final CBT)**: Treasure Hunt, ข้าม/เร่งการต่อสู้, หน้าอัปเกรด Character Gallery, ลดความแรงศัตรู/บอส 106 ตัว (เพิ่มเฉพาะ Tattoo), ลดเกณฑ์คะแนน World Boss (เช่น 500,000→330,000) + เพิ่ม Refined Iron/Gold Ingot ในรางวัลอันดับ, Badge Blueprint Selection Chest, Voyager Pack I–V, Monthly Card → Premium, กล่องจดหมาย 50→100
 - **v1.0.17 (Global Launch)**: เลือกเซิร์ฟ EU/NA/SEA, เพิ่ม Jotaro, Noble Soul (9 บท), Selection Character Shard (60 ชิ้น), Voyager Pack ถึงระดับ VI, ปรับเกณฑ์ World Boss/Trial ให้เหมาะกับรายชื่อ global, Team Builder ไฮไลต์ตัวแนะนำที่ยังไม่มี
 - หลังเปิด: แพตช์เล็กหลายครั้ง (res19/21 ฯลฯ), Jotaro Badge Blueprint เข้าร้าน Monthly Pass (ซื้อได้ 4), ตู้ Ability ให้โอกาส SSR ใน wishlist สูงขึ้นมาก, ข้อเสนอพิเศษ 10 Uncharted Fate ที่ Quest Level 5
+- **Ver 1.3 (4–5 พ.ย.)**: Joseph SSR, ปรับ Ranked/ดรอป Team Dungeon/Badge promotion · **11 พ.ย.** Game 1.0.21 Res 1.0.211 แก้บั๊ก (📖 jojowiki 28 พ.ย.)
+- **9–10 ธ.ค. อัปเดตใหญ่**: SR→SSR หลายตัว, บัฟทีม JoJo, Bloody Battle ด่าน 40, Vanilla Ice, DIO 24 ธ.ค. → [update-2026-12-09.md](update-2026-12-09.md)
 - ⚠️ หน้า Update History ของ JoJo Wiki ปิดปรับปรุงตอนอ่าน (20 พ.ย. 2026) จึงไม่ได้เก็บ patch note จากวิกิ — Wiki ให้ลิงก์ Wayback Machine (ฉบับ 19 ต.ค. 2026)
 
 ## 12. ประเด็นที่ยังไม่ชัดเจน (ทำ/ค้นต่อ)

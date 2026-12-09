@@ -3,6 +3,8 @@
 > แหล่ง: ภาพหน้าจอรายชื่อตัวละคร 12 ภาพ (UID ลงท้าย …319759) อ่านเลเวล/Ability (S)/สีไอคอนดาว แล้วจับคู่กับ [build-guide.md §4–6](../build-guide.md), [star-priority.md](star-priority.md), [global-research-2026-11-22.md](../global-research-2026-11-22.md), [joseph-ssr.md](joseph-ssr.md)
 > บิลด์รายตัว: [iggy-account2.md](iggy-account2.md) · [giorno-account2.md](giorno-account2.md) · [jotaro-account2.md](jotaro-account2.md) · [joseph-iggy-teams-account2.md](joseph-iggy-teams-account2.md) (ทีม Joseph + Iggy) · [lisalisa-account2.md](lisalisa-account2.md)
 > 📷 = อ่านจากภาพ · 📖 = จากฐานข้อมูล · 💡 = อนุมาน · ❓ = ต้องเช็กในเกม
+>
+> ⚠️ **อัปเดตใหญ่ 9–10 ธ.ค. 2026** (SR หลายตัวเลื่อนเป็น SSR, บัฟทีม JoJo, Vanilla Ice, DIO 24 ธ.ค.) — คำแนะนำที่เปลี่ยนอยู่ใน [update-2026-12-09.md §4](../update-2026-12-09.md) · อันดับ §6 ยังเป็นของก่อนอัปเดต จนกว่าจะเช็กว่าตัวไหนถูกเลื่อนขั้น
 
 ## 0. วิธีอ่านไอคอนดาวบนการ์ด ❓
 การ์ดไม่แสดงจำนวนดาว แสดงแค่สีไอคอน: 📖 **ทอง = ยังไม่ถึง ★6, รุ้ง = ★6** (ยืนยันแล้ว) · **ดำ/ทองเข้ม = ไม่มีในฐานข้อมูล** — ⚠️ ยืนยันแล้ว 22 พ.ย. ว่า **ไอคอนดำไม่ได้แปลว่า ★1**: Jotaro และ Caesar ★3 ก็เป็นไอคอนดำ ส่วน F.F. ★1 ก็ดำ → สีดำบอกได้แค่ "ยังไม่ ★6" **ต้องเช็กดาวรายตัวด้วยการนับกุญแจบนไอคอนสกิล** (กุญแจ 3 = ★1 · 2 = ★2 · 1 = ★3/4 · 0 = ★5+)
@@ -124,7 +126,8 @@
 ลำดับ jojogs: **ตัวซ้ำแรกของ Caesar / Koichi (Giorno ★2 ผ่านแล้ว)**; สำหรับแอคเคาท์นี้ F.F. ★2 ✅ แล้ว (25 พ.ย.) → ตัวซ้ำถัดไป: Koichi ★3 (*Reverb ACT 2*) หรือ F.F. ★3 — ** > ตามทีมที่ขาด** — 10 ตัวในตู้: Caesar, Avdol, Koichi, Giorno, Bucciarati, Prosciutto, Diavolo, Cioccolata, F.F., Ermes
 
 ### 4.4 ตัวลิมิเต็ด
-- **Joseph SSR** ★5 S6 ✅ (📷 25 พ.ย.) — เกินเป้าทุกแหล่งแล้ว (เกาหลี ★3 S0 · zilas ★5 S1) → **หยุดลง** shard ที่เหลือจาก *Battle of Fate* ไม่ต้องดันต่อ
+- 🆕 **9 ธ.ค.: เก็บ Astrogem ไว้ให้ DIO (24 ธ.ค., Special คุมเกม+ระเบิด, Badge แรง)** · Vanilla Ice (ตู้ 2 สัปดาห์) ยังไม่สุ่มจนกว่าจะเห็นสกิล — ดู [update-2026-12-09.md](../update-2026-12-09.md)
+- **Joseph SSR** ★5 S6 ✅ (📷 25 พ.ย.) — เกินเป้าทุกแหล่งแล้ว (เกาหลี ★3 S0 · zilas ★5 S1) → **หยุดดันดาว** · 🆕 9 ธ.ค.: ถ้าได้ Ability shard ของ Joseph ใส่ได้ (Ability เต็ม = เริ่ม Overload 10 ชั้น, Ult แรก ~6,800% vs Jotaro 3,680% — 🇰🇷) แต่ระวังข่าวเนิร์ฟ
 - **Kakyoin** S0 — Tier S, เกาหลีบอกอันดับบน "ใช้ Kakyoin เต็ม" แต่ฐานข้อมูล**ไม่มี**เกณฑ์ดาว/Ability ของ Kakyoin → ยังไม่แนะนำให้ทุ่มจนกว่าจะมีข้อมูล
 
 ## 5. ค้างตรวจ ❓

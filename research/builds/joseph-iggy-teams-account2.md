@@ -53,3 +53,7 @@ Joseph **52.6K** · Jotaro 61.3K · Diavolo ~61.1K · Caesar 55.8K · Koichi 54K
 1. ATK ของ Giorno, Lisa Lisa, Pesci, Prosciutto (หน้าตัวละคร)
 2. เทียบผลทีม A กับ Jotaro Castle ใน Arena 5–10 นัด
 3. Suppression (Gem ของ Joseph) นับ Ult เป็น "Skills" หรือไม่
+
+## อัปเดต 9 ธ.ค. 2026 💡❓
+- อัปเดตใหม่ให้ **บัฟเมื่อใส่ JoJo หลายคนในทีม** → ทีมทดลอง: **Iggy · Giorno · Lisa Lisa · Jotaro · Joseph SSR** (JoJo 3 คน) — Jotaro ATK สูงสุดจึงยังรับ Energy จาก Lisa Lisa; ยังไม่รู้เกณฑ์จำนวนคน — ดู [update-2026-12-09.md](../update-2026-12-09.md)
+- ณ 9 ธ.ค. ยังไม่มีใครเผยแพร่ทีม Joseph SSR + Iggy (Hideout community teams ไม่มี Joseph)

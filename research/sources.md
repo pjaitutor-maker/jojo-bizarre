@@ -92,3 +92,16 @@
 7. Badge Prosciutto: allthings Akira Otoishi vs Hideout Avdol (และ allthings หน้า Diavolo ว่า Akira รับดาเมจ +20%)
 8. Badge Diavolo: allthings 14 ส.ค. Rangler/Akira vs 29 ส.ค. Kenzou
 9. Tier Ermes/F.F./Koichi: ต่ำใน gamerch (ญี่ปุ่น ส.ค.) vs S ในไกด์อังกฤษ
+
+## รอบ 9 ธ.ค. 2026 (อัปเดตใหญ่) — สรุปใน [update-2026-12-09.md](update-2026-12-09.md)
+| แหล่ง | ภาษา | สถานะ |
+|---|---|---|
+| jojowiki Update_History (แก้ไข 28 พ.ย., รายการล่าสุด 11 พ.ย.), Events (9 พ.ย.), Joseph_Joestar, Vanilla_Ice | EN | ✅ ไม่มีของหลัง 3 ธ.ค. |
+| goldenspiritguides update-history (~12 พ.ย.), hideoutgacha news/tier-list/team-compositions/community teams | EN | ✅ ไม่มีของ ธ.ค. |
+| anigacha tier list (5 พ.ย. — มี Joseph SSR), Pocket Tactics (19 ก.ย.), allthings (13 ส.ค.), BlueStacks F2P (2 ก.ย.) | EN | ✅ ทั้งหมดเป็นก่อนอัปเดต |
+| jojogs.dev changelog/banners | EN | ✅ ล้าสมัย |
+| X @jojogs_official | EN | 🔎 (402) — snippet: ปิดปรับปรุง 9 ธ.ค. 06:00–09:00 UTC, live 10 ธ.ค. |
+| App Store version history | EN | ⛔ ข้อมูลผิดรุ่น (1.0.5) ทิ้ง |
+| DCinside jojogosp #1900–1951 (23 พ.ย.–9 ธ.ค.) | KO | ✅ เนื้อหาโพสต์ (คอมเมนต์ไม่โหลด) — แหล่งเดียวที่มีข้อมูลหลังอัปเดต |
+| YouTube (zilas 22 พ.ย., Rirukoi 4/6 พ.ย.) | EN | metadata เท่านั้น; transcript 429 |
+| Reddit, Inven, Ruliweb, TapTap, Bilibili, NGA, Facebook ไทย | — | ⛔/ไม่พบ |
