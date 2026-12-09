@@ -20,7 +20,29 @@
 
 → แต่ละขั้น S เพิ่มระดับสกิล 1 ช่อง (S1 = Ult, S2 = Skill, …) — Joseph S6 รวม +6 พอดี ✅ ยืนยันรูปแบบ
 
-## 1. รายชื่อทั้งหมด 📷 (เรียงตามแท็บสไตล์ในเกม)
+## 1.0 สถานะหลังอัปเดตใหญ่ 📷 (ภาพรายชื่อ 11 ภาพ, 9 ธ.ค. 2026) — ใช้ตารางนี้แทน §1 ตรงที่ขัดกัน
+
+### เลื่อนขั้นเป็น SSR ในบัญชีนี้ (8 ตัว)
+| ตัว | เดิม (22–25 พ.ย.) | ตอนนี้ | ความหมายต่อบัญชี |
+|---|---|---|---|
+| **Pesci** | R Lv100 S11 | **SSR** Lv100 S11 ดาวรุ้ง | ช่อง 5 ของ Jotaro Castle แรงขึ้นโดยไม่ต้องลงอะไร |
+| **Lisa Lisa** | SR Lv100 S5 ทอง | **SSR** Lv100 **S9** ดาวรุ้ง | ตัวส่ง Energy แรงขึ้น — ⚠️ **ATK อาจขึ้นเกินตัวแครี่** ต้องเช็ก |
+| **Secco** | SR Lv20 S8 | **SSR Lv100 S11** ดาวรุ้ง | ลงทุนเต็มแล้ว — เดิม Tier D ต้องดูสกิลใหม่ |
+| **Will A. Zeppeli** | SR Lv2 S7 | **SSR** Lv2/4 S10 ดาวรุ้ง | ยังไม่อัปเลเวล |
+| **Guido Mista** | SR Lv1 S3 | **SSR** Lv1 S8 ดาวรุ้ง | ยังไม่อัปเลเวล |
+| **Pet Shop** | SR Lv1 S5 | **SSR** Lv1 S7 ดาวรุ้ง | เกาหลีเคยบอกเป็นภัยใน Arena |
+| **Narancia** | SR Lv1 S4 | **SSR** Lv1 S5 ดาวรุ้ง | ยังไม่อัปเลเวล |
+| **Akira Otoishi** | SR Lv1 S4 | **SSR** Lv1 S5 ดาวรุ้ง | ยังไม่อัปเลเวล |
+
+ยังเป็น SR: Tonio, Keicho, Kenzou, Speedwagon, Hol Horse, Joseph SR, Lang Rangler, Abbacchio, Santviento, Chaka, Westwood, Sports Maxx, Tarukus, Melone, Zucchero, Formaggio, N'doul, Johngalli, Captain Dragon (Ghiaccio/Stroheim ไม่อยู่ในภาพ)
+
+### ค่า Ability/เลเวลที่เปลี่ยน (❓ สาเหตุ: ชดเชยจากอัปเดต หรือผู้เล่นใส่เอง)
+- SSR หลัก: **Joseph SSR S6 → S9** · **Ermes S1 → S2** · ที่เหลือเท่าเดิม (Iggy S9, Giorno S8, Jotaro S1, Prosciutto S5, Diavolo S2, Caesar S0, Bucciarati S0, Kakyoin S0, F.F. S1, Koichi S1, Avdol S1, Cioccolata S1)
+- **Lv100 เพิ่ม**: Joseph SR (Lv1 → **Lv100 S10** ดาวรุ้ง), Hol Horse (Lv60 → **Lv100** S7), Secco (Lv20 → Lv100)
+- SR ตัวรองขึ้นพร้อมกันหลายตัว (แทบไม่มีทางที่ผู้เล่นใส่เอง → 💡 น่าจะเป็นการแปลง/ชดเชยจากอัปเดต): Speedwagon S3→**S11** · Formaggio S3→S11 · Melone S3→S10 · Johngalli S3→S10 · Zucchero S5→S10 · Abbacchio S6→S10 · Kenzou S10→S11 · Lang Rangler S6→S9 · Westwood S6→S9 · Tarukus S7→S9 · Chaka S3→S8 · Captain Dragon S3→S6 · Tonio S4→S5 · Sports Maxx S3→S5 · ไอคอนดาว SR หลายตัวเปลี่ยนจากทองเป็นรุ้ง
+- 📷 การ์ดแสดงเลเวล 2 ช่อง (เช่น Will "Lv.2 | Lv.4", Sports Maxx "Lv.2 | Lv.3") ❓ ช่องที่สองคืออะไร
+
+## 1. รายชื่อทั้งหมด 📷 (เรียงตามแท็บสไตล์ในเกม) — ⚠️ สถานะก่อนอัปเดต 9 ธ.ค. ดู §1.0
 
 | สไตล์ | ตัวละคร | Rarity | Lv | Ability | ไอคอนดาว |
 |---|---|---|---|---|---|
