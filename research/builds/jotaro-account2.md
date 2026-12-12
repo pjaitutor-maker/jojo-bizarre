@@ -3,6 +3,7 @@
 > แหล่ง: ภาพหน้าจอ 11 ภาพ (Scene ทั้ง 4 ช่อง + Scene ช่อง I สำรอง 2 ชิ้น, Badge, Gem tooltip, Spirit Power 3 ชิ้น) เทียบกับ [jotaro.md](jotaro.md) (ไกด์รวม Ray/WG:B/Hideout), [badges.md](../badges.md)
 > 📷 = อ่านจากภาพ · 📖 = จากฐานข้อมูล · 💡 = อนุมาน · ❓ = ต้องเช็กในเกม
 > สถานะ (ผู้เล่นยืนยัน): **★3 S1 Lv.100** — มี *Settled Debt* + Time Stop แล้ว
+> 🆕 10 ธ.ค. (🎥 Alvor58): Jotaro ถูกบัฟที่**เลเวลสกิล 3+** — Ult 1 คริแล้วกระจาย 80% เป็นวงกว้าง, Ult 2 ใส่ควบคุมแรง, โจมตีปกติลดคูลดาวน์สกิล 1 วิ · Legend (★6): ลดดาเมจ 20% 3 วิหลังใช้สกิล · Bond: JOJO/The Fate/Stardust Crusaders/Tarot Cards · ตู้ rerun 10–24 ธ.ค. → **ข้าม** เก็บ Astrogem ไว้ DIO ([update-2026-12-12.md](../update-2026-12-12.md) §7)
 
 ## 1. สถานะปัจจุบัน 📷
 

@@ -105,3 +105,23 @@
 | DCinside jojogosp #1900–1951 (23 พ.ย.–9 ธ.ค.) | KO | ✅ เนื้อหาโพสต์ (คอมเมนต์ไม่โหลด) — แหล่งเดียวที่มีข้อมูลหลังอัปเดต |
 | YouTube (zilas 22 พ.ย., Rirukoi 4/6 พ.ย.) | EN | metadata เท่านั้น; transcript 429 |
 | Reddit, Inven, Ruliweb, TapTap, Bilibili, NGA, Facebook ไทย | — | ⛔/ไม่พบ |
+
+## รอบ 12 ธ.ค. 2026 (วิจัยรอบ 2) — สรุปใน [update-2026-12-12.md](update-2026-12-12.md)
+| แหล่ง | ภาษา | สถานะ |
+|---|---|---|
+| jojowiki Golden_Spirit_(Game) (ตาราง Bond เพิ่ม 11–12 ธ.ค., รายชื่อ 8 SSR ใหม่) + Update_History (แก้ 11 ธ.ค.) | EN | ✅ (curl ตรงโดน Cloudflare challenge — ต้องใช้ WebFetch) |
+| X @jojogs_official status 2130709063260402139 (patch note 9 ธ.ค.) | EN | ✅ ผ่าน fxtwitter API |
+| hideoutgacha news "december-10-new-version-jotaro-rerun" | EN | ✅ |
+| gacha.gg/jojo-golden-spirit (tier รวม 6 แหล่ง 12 ธ.ค. แต่ข้อมูลก่อนแพตช์), game.guide (mirror) | EN | ✅ ใหม่ |
+| Pocket Gamer tier list (7 ธ.ค., ก่อนแพตช์) | EN | ✅ |
+| lancedex.net | EN | ⚠️ เข้าได้แต่มีประกาศห้าม AI อ่าน/สรุป — ไม่ใช้ |
+| tychara, bloxodes, gachago, golden-spirit.wiki, jojogoldenspirit.wiki, jojosbizarreadventuregoldenspirit.wiki | EN | ✅ ค้าง (ส.ค.–พ.ย.) |
+| kongbakpao, twinfinite, progameguides, allthings.how | EN | ⛔ 403 |
+| DCinside jojogosp #1952–1990 (ลบแล้ว 9 โพสต์; คอมเมนต์โหลดไม่ได้) — สำคัญ: #1962 ภาพ Legend, #1968 ภาพประกาศ Vanilla Ice, #1984 tier | KO | ✅ |
+| YouTube (yt-dlp ต้องใส่ `--js-runtimes node` ไม่งั้น 429): Alvor58 Bltu4fHvO8g / dV1xRKwXF6E (ES, เทียบสกิลเก่า-ใหม่), Zepto14 pbxqeKwXUBo / I-DxvTN-4kE / lwyFYn7pZ9Q / d-BDcSNaKDE / 41gzlMe3ARY (ES, ข้อมูลหลุด DIO/Vanilla Ice), Rirukoi y--t7dS_eJ0 (EN), Boutsardine (FR), คลิปทางการ 9MEBAOUHLus | ES/EN/FR | ✅ ถอดเสียงเต็ม |
+| Ray How To Gacha (เลิกเล่น 30 ก.ย.), trueeevil (เลิก 23 ก.ย.), WG:B (คลิปสุดท้าย 27 ต.ค.), zilas (22 พ.ย.) | EN | ℹ️ ไม่มีของหลังอัปเดต |
+| Discord: jojogs.dev discord.gg/nQmjECf9Z7, tychara discord.gg/QuFj9N4wc5 | EN | 🔎 ไม่ได้เข้า |
+| ญี่ปุ่น (game8/gamewith/altema) | JP | ℹ️ เกมไม่เปิดในญี่ปุ่น — ไม่มีข้อมูล |
+| จีน: 乔乔的奇妙冒险：黄金赞歌 (taptap.cn/app/786756) | CN | ℹ️ ยัง pre-register |
+| Reddit (403/login), Arca.live (403), Naver/Inven/Ruliweb, Pantip/Facebook ไทย, TikTok | — | ⛔/ไม่พบ |
+
