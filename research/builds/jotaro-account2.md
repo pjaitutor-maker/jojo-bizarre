@@ -17,7 +17,7 @@
 
 📖 ตรงเซตแนะนำ (*Greatest High* ×4) · Crit Rate จาก Scene รวม 13%
 
-**รูปแบบช่อง Scene (เทียบ Iggy/Giorno/Jotaro) 💡**: ค่าหลักตัวแรกของ **ช่อง I = ATK เสมอ**, **ช่อง II = HP เสมอ**; ช่อง III และ IV สุ่มทั้งคู่ (Jotaro IV ได้ ATK/ATK, Giorno III ได้ HP/HP) → ช่อง III ของ Jotaro หา ATK/ATK ได้
+> ✅ **กติกา Scene (ผู้เล่นยืนยัน 14 ธ.ค.)**: ค่าหลักตัวบน **ล็อกตามช่อง — ช่อง I = ATK, ช่อง II = HP, ช่อง III = DEF** เปลี่ยนไม่ได้ → ประเมินชิ้น Scene จาก **ค่าหลักตัวล่าง + ค่ารอง (Extra Attribute)** เท่านั้น อย่าแนะนำให้หาชิ้นที่ค่าหลักตัวบนต่างออกไป (~~เดิมอนุมานว่าช่อง III สุ่มได้~~ — ภาพ Giorno ช่อง III ที่อ่านเป็น HP/HP น่าจะอ่านผิดช่อง ❓)
 
 **Scene ช่อง I สำรอง 2 ชิ้น (ยังไม่อัป)**: ATK +2,682 ×2 · ชิ้น A = Crit Rate 5% + Effect Hit 5% · ชิ้น B = Crit Rate 5% + Crit Boost 500 → **ไม่ต้องเปลี่ยน** ช่อง I ที่ใส่อยู่ดีกว่าทั้งคู่แล้ว (+16, Crit 7% + Melee DMG 5%)
 
@@ -50,7 +50,7 @@
 
 ## 2. สิ่งที่เพิ่มได้ เรียงตามความคุ้ม
 
-1. **Scene ช่อง III: หาชิ้น ATK/ATK มาแทน** ค่าหลัก DEF +2,682 ไม่ช่วยดาเมจ (ช่อง IV ได้ ATK/ATK แสดงว่าสุ่มได้) — ย้ายค่าอัปไปชิ้นใหม่ไม่เสีย 100% 📖 · ค่ารอง Melee DMG + Attack Speed ของชิ้นเดิมดีอยู่แล้ว ถ้าชิ้นใหม่ได้ Crit Rate จะดีกว่า
+1. ~~Scene ช่อง III: หาชิ้น ATK/ATK มาแทน~~ **ยกเลิก 14 ธ.ค.** — DEF ตัวบนล็อกตามช่อง III; ชิ้นนี้ค่าหลักตัวล่าง ATK + ค่ารอง Melee DMG + Attack Speed ดีอยู่แล้ว ✅
 2. ✅ **ทำแล้ว 25 พ.ย.** — reshape Block Strength ทั้ง 2 ชิ้น (ได้ Single-Target DMG 9.5% และ Attack Speed 10%)
 3. ✅ **ทำแล้ว 25 พ.ย.** — ชิ้น A 5 → 6 ช่อง · ⚠️ ชิ้น A ช่อง 2 กลายเป็น Single-Target DMG Reduction 12.4% (เสีย Attack Speed 10.7%) → ถ้าใน Arena Jotaro **ไม่ได้ตายเร็ว** ให้ reshape ช่องนี้เป็น Melee DMG / Single-Target DMG / Basic Attack Strength; ถ้า Jotaro โดนรุมตายก่อนปล่อย Ult ค่อยเก็บไว้
 4. **Scene ช่อง II: +12 → +16** (ค่าหลัก HP ล็อก เปลี่ยนไม่ได้; Crit Rate 6% ดีอยู่แล้ว)
