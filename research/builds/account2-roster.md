@@ -24,7 +24,7 @@
 
 > 🆕 12 ธ.ค.: ดาวรุ้ง (★6) = **ยศ Legend** มี passive ใหม่ → 8 ตัวด้านล่างได้แล้วทุกตัว (Lisa Lisa: พวกในระยะ 2 ช่องฟื้น Energy 30/วิ · Will A. Zeppeli: พวกในระยะ 2 ช่อง ATK +10%) + สกิลใหม่ของตัวที่เลื่อนขั้น/บัฟ Jotaro/Iggy/Bucciarati/Diavolo และคำแนะนำล่าสุด → [update-2026-12-12.md](../update-2026-12-12.md) §3, §4, §7
 
-> 📱 บัญชีนี้เล่นบน **iPad** (ผู้เล่นยืนยัน 14 ธ.ค.; UID ลงท้าย …319759) · 14 ธ.ค. Switch Wish ตู้ถาวร (Diavolo/Bucciarati/Avdol) → เลือก **Bucciarati** (S0 → ตัวซ้ำให้ S1 *Zipper Space*) ใช้ตั๋วฟรีเท่านั้น
+> 📱 บัญชีนี้เล่นบน **iPad** (ผู้เล่นยืนยัน 14 ธ.ค.; UID ลงท้าย …319759) · 14 ธ.ค. Switch Wish ตู้ถาวร (Diavolo/Bucciarati/Avdol) → เลือก **Bucciarati** (S0 → ตัวซ้ำให้ S1 *Zipper Space*) ใช้ตั๋วฟรีเท่านั้น → ✅ ได้แล้ว: Bucciarati **★2 S2** ATK 61.7K (สูงกว่า Jotaro 61.3K ⚠️ ทีมที่มี Lisa Lisa) — ลำดับ Ability shard ถัดไป = Caesar S1
 
 ### เลื่อนขั้นเป็น SSR ในบัญชีนี้ (8 ตัว)
 | ตัว | เดิม (22–25 พ.ย.) | ตอนนี้ | ความหมายต่อบัญชี |

@@ -2,7 +2,8 @@
 
 > แหล่ง: ภาพหน้าจอ Dramatic Scene 4 ช่อง (Preset Plan 1) เทียบกับ [characters.md](../characters.md) (สกิล/บิลด์ Hideout), [build-guide.md](../build-guide.md), [badges.md](../badges.md), [update-2026-12-12.md](../update-2026-12-12.md)
 > 📷 = อ่านจากภาพ · 📖 = จากฐานข้อมูล · 💡 = อนุมาน · ❓ = ต้องเช็กในเกม
-> สถานะ: SSR **S0** Lv.100 ดาวดำ (ยังไม่รู้ดาว ❓) · 14 ธ.ค. เลือก Bucciarati ใน Switch Wish (เป้า S1 *Zipper Space*)
+> สถานะ 📷 14 ธ.ค. (หลัง Switch Wish): **★2 S2** Lv.100 — กุญแจ 2 อัน (Passive 2–3 ยังล็อก) · ไอคอน Ult มีลูกศรสลับ = **ได้ *Zipper Space* แล้ว ✅** · เลเวลสกิล Ult 2 / Skill 2 / Passive 1 = 1 (ยืนยันกติกา S1→Ult +1, S2→Skill +1)
+> ค่าสถานะ: **ATK 61.7K** · DEF 16.4K · HP 481.2K · ⚠️ ATK สูงกว่า Jotaro (61.3K) → ถ้าอยู่ทีมเดียวกับ Lisa Lisa, Energy จะไหลไป Bucciarati แทน Jotaro
 
 ## เป้าดาว/Ability 📖
 ★1 + **S1** (*Zipper Space*) = ขั้นต่ำที่ใช้งานได้ → **★5** (*Arrivederci!* ยืดดีบัฟ 5 วิ + Damage Amp) = เป้าเต็ม · S6+/★6 (Legend: เป้ารับดาเมจ +0.3%/ดีบัฟ) = สายวาฬ
@@ -18,7 +19,7 @@
 รวมจาก Scene: Crit Rate 11% · Crit Boost 500 · Melee DMG 14% · Single-Target DMG 5%
 
 ## สิ่งที่ทำได้ เรียงตามความคุ้ม
-1. **ได้ S1** (Switch Wish/ตัวซ้ำ) — สำคัญกว่าของสวมใส่ทั้งหมด
+1. ✅ **ได้ S1 แล้ว (14 ธ.ค., ตอนนี้ S2)** → ตั้ง Ult เป็น *Zipper Space* · ต่อไป: ตัวซ้ำ → ★3 (*Extended Strike*) → **★5 (*Arrivederci!*)** · Ability shard ไม่ต้องลงเพิ่ม (ให้ Caesar S1)
 2. Scene: ค่าหลักตัวบนล็อกตามช่อง (I=ATK, II=HP, III=DEF) → ดูแค่ค่าหลักตัวล่าง + ค่ารอง · ทั้ง 4 ชิ้นใช้ได้แล้ว จุดอ่อนเดียว = Accuracy ในช่อง III (เปลี่ยนเมื่อเจอชิ้นที่ค่ารองดีกว่า ไม่เร่ง)
 3. **อัปทุกชิ้น +12 → +16** เริ่มจากช่อง I และ IV (ค่าหลัก ATK สองค่า)
 4. Badge / Gem / Spirit Power ❓ ยังไม่เห็นภาพ — เป้า 📖: Avdol Badge (Mythic) ระยะยาว · ตอนนี้ Bucciarati หรือ Kenzou Badge (Legendary) · Gem Flurry (หรือ Drain ถ้าเน้น PvP) · ห้าม Akira Otoishi
