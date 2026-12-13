@@ -13,10 +13,12 @@
 |---|---|---|---|
 | I | Attack +4,961, Attack +4,425 | **Crit Rate +5%**, **Crit Boost +500** | ✅ ดี |
 | II | HP +66.4K (ล็อก), Attack +4,425 | **Crit Rate +6%**, Effect Hit +5% | ✅ ใช้ได้ — Effect Hit ไม่เสียเปล่าสำหรับตัวนี้ (Ult สตัน 80%, Passive 2 ใบ้ 25%) |
-| III | Defense +1,944 (ล็อก), Attack +3,888 | **Melee DMG +8%** (ม่วง = ค่าสูง), Accuracy Rate +5% | ✅ ใช้ได้ — Melee DMG ดี, Accuracy ช่วยน้อย (ถ้ามีชิ้นช่อง III ที่ค่ารอง Crit/Melee DMG ทั้งคู่ค่อยเปลี่ยน) |
+| III 🆕 | Defense +1,944 (ล็อก), **Attack +4,961** (สีฟ้า = ค่าสูง) | **Melee DMG +5%**, **Single-Target DMG +6%** (ขึ้นตอนอัป) | ✅ **เปลี่ยนแล้ว 14 ธ.ค.** — ชิ้นเดิม (ATK 3,888 · Melee DMG 8% + Accuracy 5%) ถอดเก็บ · ได้ ATK +1,073 และค่ารองดาเมจ 11% (เดิม 8%) |
 | IV | Attack +4,425, Attack +4,425 | **Melee DMG +6%**, **Single-Target DMG +5%** | ✅ ดีมาก (ตรงบทบาทตีเป้าเดียว) |
 
-รวมจาก Scene: Crit Rate 11% · Crit Boost 500 · Melee DMG 14% · Single-Target DMG 5%
+รวมจาก Scene (14 ธ.ค. หลังเปลี่ยนช่อง III): Crit Rate 11% · Crit Boost 500 · Melee DMG 11% · Single-Target DMG 11%
+
+💡 การ Enhance เพิ่มได้ทั้งค่าหลักตัวล่าง (สีฟ้า = ค่าสูงเท่าช่อง I: 4,961) และค่ารอง (ตัวเลขเขียว) — ชิ้น ✦✦ +0 ATK 2,682 → +12 ได้ 3,888 (ปกติ) หรือ 4,961 (ฟ้า)
 
 ## สิ่งที่ทำได้ เรียงตามความคุ้ม
 1. ✅ **ได้ S1 แล้ว (14 ธ.ค., ตอนนี้ S2)** → ตั้ง Ult เป็น *Zipper Space* · ต่อไป: ตัวซ้ำ → ★3 (*Extended Strike*) → **★5 (*Arrivederci!*)** · Ability shard ไม่ต้องลงเพิ่ม (ให้ Caesar S1)
