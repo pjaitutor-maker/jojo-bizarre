@@ -125,3 +125,14 @@
 | จีน: 乔乔的奇妙冒险：黄金赞歌 (taptap.cn/app/786756) | CN | ℹ️ ยัง pre-register |
 | Reddit (403/login), Arca.live (403), Naver/Inven/Ruliweb, Pantip/Facebook ไทย, TikTok | — | ⛔/ไม่พบ |
 
+## รอบ 23 ธ.ค. 2026 — ลองผ่าน Chrome ที่ผู้ใช้ล็อกอิน
+| แหล่ง | ภาษา | สถานะ |
+|---|---|---|
+| Discord jojogs.dev (nQmjECf9Z7) | EN | ⛔ invite หมดอายุ |
+| Discord Tychara (QuFj9N4wc5) — เข้าแล้วด้วยบัญชีผู้ใช้ | EN | ⚠️ เซิร์ฟรวมหลายเกม มีโพสต์ JoJo แค่ 1 อัน (12 ส.ค.) ลิงก์ guild G7VmcQjXr หมดอายุ — ไม่มีข้อมูลใช้ได้ |
+| Discord "JoJo's Bizarre Adventure: GS" (DISBOARD id 1502511217065857236) | EN | 🔎 53 คน อ้าง official แต่ไม่ bump 95 วัน — ยังไม่ได้เข้า |
+| Reddit | EN | ⛔ เครื่องมือ browser ถูกบล็อกโดย policy (ห้ามอ้อม) |
+| 5ch (find.5ch.io) | JP | ⛔ ไม่มีกระทู้เกมนี้ (เกมไม่เปิดในญี่ปุ่น) |
+| namu.wiki 죠죠의 기묘한 모험: 골든 스피릿 | KO | ✅ ผ่าน Chrome อ่านได้ แต่บาง (รายชื่อตัวละคร, ส่วนประเมินว่าง, แก้ล่าสุด 16 พ.ย.) — ผู้พัฒนา KLabGames + Wanda Cinemas Games |
+| arca.live | KO | ✅ ผ่าน Chrome เข้าได้ แต่ไม่พบ channel ของเกม |
+
