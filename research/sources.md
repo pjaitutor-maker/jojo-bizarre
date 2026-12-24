@@ -129,7 +129,7 @@
 | แหล่ง | ภาษา | สถานะ |
 |---|---|---|
 | Discord jojogs.dev (nQmjECf9Z7) | EN | ⛔ invite หมดอายุ |
-| Discord Tychara (QuFj9N4wc5) — เข้าแล้วด้วยบัญชีผู้ใช้ | EN | ⚠️ เซิร์ฟรวมหลายเกม มีโพสต์ JoJo แค่ 1 อัน (12 ส.ค.) ลิงก์ guild G7VmcQjXr หมดอายุ — ไม่มีข้อมูลใช้ได้ |
+| Discord Tychara (QuFj9N4wc5) — เข้าแล้วออกแล้ว (24 ธ.ค.) | EN | ⚠️ เซิร์ฟรวมหลายเกม มีโพสต์ JoJo แค่ 1 อัน (12 ส.ค.) ลิงก์ guild G7VmcQjXr หมดอายุ — ไม่มีข้อมูลใช้ได้ |
 | Discord "JoJo's Bizarre Adventure: GS" (DISBOARD id 1502511217065857236) | EN | 🔎 53 คน อ้าง official แต่ไม่ bump 95 วัน — ยังไม่ได้เข้า |
 | Reddit | EN | ⛔ เครื่องมือ browser ถูกบล็อกโดย policy (ห้ามอ้อม) |
 | 5ch (find.5ch.io) | JP | ⛔ ไม่มีกระทู้เกมนี้ (เกมไม่เปิดในญี่ปุ่น) |
