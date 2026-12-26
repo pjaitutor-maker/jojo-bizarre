@@ -2686,6 +2686,14 @@ No recorded teams use this character yet.
 - Stand: Hamon · แท็ก: SupportRange 1Single-Target HealingEnergy Restoration
 - ค่า Lv.100: HP 258,200 / ATK 17,000 / DEF 7,108
 
+**หลังอัปเดต 10 ธ.ค. 2026 (📷 สกิลในเกม, แอคอีกบัญชี ★5 S6, 26 ธ.ค.)** — เลื่อนเป็น SSR
+- Ultimate Breathing Technique: ฮีล **2 คน** = ตัว HP% ต่ำสุด + ตัว ATK สูงสุด ในระยะ 5 ช่อง; Lv1 25% Max HP ของ Zeppeli + Energy 100/วิ 3 วิ · Lv2 30%/4 วิ · Lv3 35%/5 วิ · Lv4 40%/5 วิ (S11)
+- Skill Sendo Wave Kick: Lv1 400%, ทำลายโล่, Stun 80% 2 วิ, CD 14 · Lv2 450%/90%/CD 12 · Lv3 500%/100%/CD 10 + ศัตรูที่โดนเสีย Energy 60/วิ 5 วิ (S7)
+- P1 Hamon Master: Lv1 ATK/HP +10%, สกิลติด Block Down 2 สแต็ก, อัลติให้ Hamon Surge กับตัวเอง+เป้า · Lv2 15% / Surge 12% · Lv3 20% / Surge 20% (S8)
+- P2 Hamon Energy: Lv1 โล่/ฮีล +10%, ตีแวมไพร์/ซอมบี้ +2% HP ปัจจุบัน (cap 100% ATK) · Lv2 15%/3% · Lv3 20%/4% (S9)
+- P3 Deep Pass Overdrive: Lv1 หลังเริ่มสู้ 10 วิ ให้ Attack Up 5 สแต็ก + Energy 200/วิ 3 วิ แก่พันธมิตร ATK สูงสุดในระยะ 5 ช่อง · Lv2 8 วิ · Lv3 5 วิ + 400/วิ (S10)
+- 💡 บทบาท = ป้อน Energy/บัฟให้ตัว ATK สูงสุด (แบบเดียวกับ Lisa Lisa) + ฮีล + สตันตัดโล่
+
 **สกิล (ค่า Lv.1)**
 - **Ultimate: Breathing Technique** — Zeppeli uses his Hamon breathing technique to heal 1 allies with the lowest HP percentage within 5 tiles, restoring 25% of Zeppeli's Max HP, and 80 Energy per second for 5 seconds.
 - **Skill: Sendo Wave Kick** — Zeppeli releases a Sendo Wave Kick. Deals damage equal to 400% of Attack, immediately breaks the target's Shield, and has a 80% chance to Stun the target for 2 seconds. Cooldown: 14 seconds.
