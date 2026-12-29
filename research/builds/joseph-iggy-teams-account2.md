@@ -79,3 +79,17 @@ Joseph **52.6K** · Jotaro 61.3K · Diavolo ~61.1K · Caesar 55.8K · Koichi 54K
 4. ❓ ลองใส่ **Pesci SSR S11 ดาวรุ้ง** (บัญชีนี้มี) แทน Lisa Lisa เพื่อเกี่ยว Prosciutto/Giorno ศัตรูออกมาก่อน
 5. ⚠️ ข้อเสนอ "ดัน Jotaro ถึง ★6 เป็นอันดับแรก" **ขัดกับ** [update-2026-12-12.md](../update-2026-12-12.md) §7 (ข้ามตู้ Jotaro rerun, เก็บ Astrogem ไว้ DIO) — ตู้ rerun จบ 24 ธ.ค. แล้ว ตัวซ้ำ Jotaro ตอนนี้ได้ทางกล่อง Season Pass (เลือก Jotaro) → ใช้ทางนั้นได้ แต่ไม่ควรเทกาชาไล่ ★6 ก่อนเช็กว่า DIO ออกตู้แบบไหน
 
+### ทีมก๊อปเมต้า (iPad มีครบ 5 ตัว Lv100) 💡❓ — 30 ธ.ค.
+**Pesci (หน้า) · Prosciutto · Jotaro · Joseph SSR · Giorno** = เอา Lisa Lisa + Iggy ออก ใส่ Pesci + Prosciutto
+| ตัว | สถานะบัญชีนี้ |
+|---|---|
+| Pesci | SSR S11 ★6 (รุ้ง) |
+| Prosciutto | SSR S5 ทอง — ❓ ยังไม่รู้ดาว (นับกุญแจ) |
+| Jotaro | S3 ทอง (คลิป 27 ธ.ค.) |
+| Joseph SSR | S9 ★5 ทอง |
+| Giorno | S8 ★6 |
+- Bond: JOJO (+2% ดาเมจ) + The Fate (+2% ดาเมจ, +2% ลดดาเมจ) ยังได้ · เสีย Tarot (+30 Energy เริ่ม, Iggy) · Hitman Team ต้อง 3 ตัว (มีแค่ Pesci+Prosciutto) ไม่ติด
+- ลำดับ Ult: Pesci เกี่ยว → Prosciutto หมอก → Jotaro
+- เสี่ยง: ไม่มี Lisa Lisa ส่ง Energy → Jotaro อัลติช้าลง (เหลือ Giorno ส่งให้ตัว ATK สูงสุด — Jotaro ต้อง ATK สูงสุด, เช็ก Prosciutto) · ไม่มี Iggy ลดดาเมจระยะไกล · เจอทีมเดียวกันที่ S/ดาวสูงกว่า ฝั่งที่ Pesci เกี่ยวก่อนได้เปรียบ
+- ใช้ได้ทั้งเป็นทีมบุกและทีมรับ (Defensive Lineup) — ทดสอบ 5–10 นัดเทียบกับ Jotaro Castle เดิม
+
