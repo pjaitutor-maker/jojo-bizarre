@@ -57,3 +57,25 @@ Joseph **52.6K** · Jotaro 61.3K · Diavolo ~61.1K · Caesar 55.8K · Koichi 54K
 ## อัปเดต 9 ธ.ค. 2026 💡❓
 - อัปเดตใหม่ให้ **บัฟเมื่อใส่ JoJo หลายคนในทีม** → ทีมทดลอง: **Iggy · Giorno · Lisa Lisa · Jotaro · Joseph SSR** (JoJo 3 คน) — Jotaro ATK สูงสุดจึงยังรับ Energy จาก Lisa Lisa; ยังไม่รู้เกณฑ์จำนวนคน — ดู [update-2026-12-09.md](../update-2026-12-09.md)
 - ณ 9 ธ.ค. ยังไม่มีใครเผยแพร่ทีม Joseph SSR + Iggy (Hideout community teams ไม่มี Joseph)
+
+## อัปเดต 30 ธ.ค. 2026 — ทีมที่แพ้ทางใน Extreme Trial Team 📷💡❓
+> ส่งต่อจาก session บัญชีหลัก (iPhone) · ผู้ใช้ยืนยันทีมศัตรูแล้ว · คำแนะนำ**ยังไม่ได้ทดสอบในเกม**
+
+**ทีมศัตรูที่ทั้ง 2 บัญชีแพ้:** Pesci (ยืนหน้า) · Jotaro · Prosciutto · Joseph · Giorno
+- iPad แพ้ 27 ธ.ค.: ทีมเรา Joseph S9 / Jotaro S3 ทอง / Giorno S8 / Lisa Lisa S9 / Iggy S9 ยืนกระจุก 2 คอลัมน์ → ตายหมดใน ~5 วิ อัลติออกแค่ Joseph
+- บัญชีหลักแพ้ 29 ธ.ค. (−25 ถ้วย) ทั้งที่ยืนกระจายแล้ว
+
+**กลไก** (💡 จากคลิป + 📖 characters.md)
+- Pesci เกี่ยวตัวที่**ไกลที่สุดในระยะ 6 ช่อง**เข้ากลางทีมศัตรู → มักโดนตัวแครี่/ซัพพอร์ตแถวหลัง
+- Prosciutto: Ult ตีทุกตัว 140% ATK ทุก 0.5 วิ นาน 5 วิ + Senility · สกิลลบบัฟ (Dispel) · passive ประหารตัวที่ติด Senility เลือดต่ำ
+- Giorno ศัตรูฮีลก้อนใหญ่ (เห็น Regeneration +876K) ลบดาเมจช่วงเปิดของเรา
+- Joseph ได้โบนัสกับเป้าเลือด <50% → เก็บตกหลังหมอก
+- ฝั่งเราโดน Suppressed/Incapacitated ทั้งทีม → Ult ไม่ออก
+
+**แนวทาง (iPad)**
+1. ดู Defensive Lineup ก่อนกด Challenge — เห็น Prosciutto + Pesci + Giorno ด้วยกัน → **รีเฟรชหลบ** (แพ้ −25 / ชนะ +53–80)
+2. กระจายแถว และอย่าให้ Jotaro/Giorno เป็นตัวไกลสุดในระยะ 6 ช่องของ Pesci ศัตรู (ถอยเกิน 6 ช่อง หรือให้ Iggy เป็นตัวที่โดนเกี่ยว)
+3. Talent **Effect Res** (Spirit ทองขึ้นไป) ให้ Giorno/Iggy/Lisa Lisa → [spirit-talents.md](spirit-talents.md)
+4. ❓ ลองใส่ **Pesci SSR S11 ดาวรุ้ง** (บัญชีนี้มี) แทน Lisa Lisa เพื่อเกี่ยว Prosciutto/Giorno ศัตรูออกมาก่อน
+5. ⚠️ ข้อเสนอ "ดัน Jotaro ถึง ★6 เป็นอันดับแรก" **ขัดกับ** [update-2026-12-12.md](../update-2026-12-12.md) §7 (ข้ามตู้ Jotaro rerun, เก็บ Astrogem ไว้ DIO) — ตู้ rerun จบ 24 ธ.ค. แล้ว ตัวซ้ำ Jotaro ตอนนี้ได้ทางกล่อง Season Pass (เลือก Jotaro) → ใช้ทางนั้นได้ แต่ไม่ควรเทกาชาไล่ ★6 ก่อนเช็กว่า DIO ออกตู้แบบไหน
+
