@@ -93,3 +93,23 @@ Joseph **52.6K** · Jotaro 61.3K · Diavolo ~61.1K · Caesar 55.8K · Koichi 54K
 - เสี่ยง: ไม่มี Lisa Lisa ส่ง Energy → Jotaro อัลติช้าลง (เหลือ Giorno ส่งให้ตัว ATK สูงสุด — Jotaro ต้อง ATK สูงสุด, เช็ก Prosciutto) · ไม่มี Iggy ลดดาเมจระยะไกล · เจอทีมเดียวกันที่ S/ดาวสูงกว่า ฝั่งที่ Pesci เกี่ยวก่อนได้เปรียบ
 - ใช้ได้ทั้งเป็นทีมบุกและทีมรับ (Defensive Lineup) — ทดสอบ 5–10 นัดเทียบกับ Jotaro Castle เดิม
 
+## อัปเดต 31 ธ.ค. 2026 — คลิป Arena 5 นัด ทีม Zeppeli (วิเคราะห์ทีละ 1–2 เฟรม/วิ) 📷
+ทีม (พลัง 515,662): Joseph S9 · Jotaro S3 · Giorno S8 · Zeppeli S11 · Iggy S9 — ยืนเป็นก้อนเดียว ทุกตัวห่าง Joseph ≤1 ช่อง (Iggy หน้า, Joseph หลัง Iggy, Jotaro บน, Giorno+Zeppeli หลังซ้าย)
+
+| นัด | ศัตรู | ผล | ถ้วย | สรุป |
+|---|---|---|---|---|
+| 1 | TomMie 666K: DIO S11, Joseph SSR S11, Giorno S11, F.F. S11, Iggy S3 | ❌ ตายหมดใน 6 วิ | 1647 (−23) | DIO Time Stop ตอน 90 วิ + Joseph ศัตรู Suppress ทั้งก้อน → Joseph เราไม่ได้อัลติเลย |
+| 2 | Fugo 621K: Giorno S6, Prosciutto S11, Ermes S1, Jotaro S11, Cioccolata S11 | ✅ จบ 70 วิ | 1685 (+38) ขึ้น Veteran I | ไม่มี DIO → Joseph อัลติวินาทีแรก + 3 ครั้งใน 8 วิ; Zeppeli ฮีล Joseph +761K; ตายแค่ Joseph (ถูกทิ้งเดี่ยวในหมอก Prosciutto) |
+| 3 | 游尚 471K: DIO S11, Ermes S1, Lisa Lisa S3, Joseph SSR S2, Giorno S7 | ✅ จบ 76 วิ | 1724 (+39) | DIO เปิดเหมือนนัด 1 → Joseph โดนล็อกถึง 81 วิ; เสีย Giorno/Zeppeli/Jotaro แต่ทีมศัตรูอ่อนกว่า |
+| 4 | ihsan 505K: Diavolo S8, Jotaro S4, Giorno S3, Iggy S0, Joseph S1 | ✅ ไม่เสียใคร | 1733 (+9) | Diavolo ดำดิ่งเข้าหลังแต่ตายใน ~4 วิ |
+| 5 | Diamondace 454K: Diavolo S3, Jotaro S6, DIO S11, Prosciutto S2, Giorno S3 | ✅ จบ 75 วิ | 1742 (+9) | Giorno ตายก่อน (ยืนเดี่ยวปีกซ้าย โดน Diavolo); Joseph+Zeppeli ตายพร้อมกัน 79 วิ (ยืนติดกัน โดนระเบิดชุดเดียว) |
+ข้าม (ดูรายชื่อแล้วไม่สู้): CherryBoy 623K (DIO S11, Kakyoin S11, Giorno S11), Reiji26 617K (DIO S11, Prosciutto S8, Abbacchio S11) — ถูกแล้ว
+
+**บทเรียน**
+1. **DIO S11 = ภัยอันดับ 1**: เปิด Time Stop วินาทีแรก + Joseph ศัตรู Suppress → ตัวทำดาเมจเราโดนล็อก; ทีมที่มี DIO S11 และพลังสูงกว่าเรา → รีเฟรชหนี
+2. **ยืนเป็นก้อน = โดน CC/AoE ทั้งทีม**; แต่ยืนเดี่ยวไกลเกิน = โดน Diavolo/หมอกเก็บ → กระจายห่างกัน ~1 ช่อง ไม่ทิ้งใครไว้ปีกสุด; Zeppeli ยังต้องห่าง Joseph ≤5 ช่อง
+3. Zeppeli คุ้มเมื่อรอดเกิน ~86 วิ (ฮีล +761K + Energy ให้ Joseph)
+4. ถ้วย: ชนะคู่แรงกว่า ~+38, ชนะคู่อ่อน +9, แพ้ −23 → คู่ที่ดีที่สุด = พลังใกล้/สูงกว่าเรา **แต่ไม่มี DIO S11**
+5. ไม่มีการเปิดหน้าสถิติหลังแมตช์ — รอบหน้าให้เปิด (ไอคอนกราฟบนหน้า Victory/Defeat)
+❓ ยังไม่ชัด: ตัวฆ่า Joseph+Zeppeli ที่ 79 วิ นัด 5 (DIO หรือ Diavolo), เงื่อนไข RUSH
+
