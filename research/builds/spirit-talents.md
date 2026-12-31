@@ -53,3 +53,11 @@ Gold and red Spirits are scarce; purple Spirits are common.
 | Ult/skill carry | Pesci, Narancia, Koichi | Ultimate / Skill Strength, Skill Charge, Single-Target (Pesci) / AoE (Narancia) DMG | DMG Boost Rate (rare); otherwise none |
 | Healer/shielder | Giorno, Will, Tonio | Healing Bonus, Shield Bonus, Skill Charge | Healing Bonus, Shield Bonus |
 | Tank | Iggy, Ermes, Leone | Shield Bonus (Iggy sand shield), Shielded Bonus, Healing Received, Resilience, DMG Reduction, Crit Res | Nearly all of the pool |
+
+## Reshape mechanics (iPad account, 2026-12-31) 📷
+- Reshape works on **one talent line**. The tier it rerolls into, and the stone it uses, follow **that line's colour**, not the Spirit's colour:
+  - red line (even on a gold Spirit) → "random **Mythic** talent", red stone ×10 + 50K coins
+  - gold line → "random **Legendary** talent", gold stone ×10 + 40K coins
+- The new line replaces the old one right away (no keep-old prompt seen ❓).
+- Results so far: Iggy Debuff Prof → Resilience 11.3% (2 tries) · Giorno Attack Speed → Healing Bonus 6.8% · Joseph red Attack Speed 10.2 → DMG Boost Rate 5.8% (~13 tries).
+
